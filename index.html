@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>李乐乐的课表</title>
+    <style>
+        /* CSS 样式部分：让 PDF 框架占据整个浏览器窗口 */
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%; /* 确保 body 和 html 占据全部高度 */
+            overflow: hidden; /* 隐藏滚动条，因为 iframe 内部会有滚动条 */
+        }
+        
+        /* 设置 iframe 的样式 */
+        .pdf-viewer {
+            width: 100%; /* 宽度占满 */
+            height: 100%; /* 高度占满 */
+            border: none; /* 移除 iframe 默认边框 */
+        }
+    </style>
+</head>
+<body>
+
+    <iframe 
+        src="李乐乐的课表.pdf" 
+        class="pdf-viewer" 
+        title="李乐乐的课表"
+        allowfullscreen
+    >
+        <p>您的浏览器不支持内嵌框架。请 <a href="AI就业班.pdf">点击此处下载 PDF 文件</a> 查看。</p>
+    </iframe>
+
+</body>
+</html>
